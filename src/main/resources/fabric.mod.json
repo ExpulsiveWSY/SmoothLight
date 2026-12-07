@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothlight",
+  "version": "${version}",
+  "name": "SmoothLight",
+  "description": "Lighting performance improvements and smooth shadow rendering for vanilla clients.",
+  "authors": ["smoothlight-team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.smoothlight.client.SmoothLightClient"]
+  },
+  "mixins": ["smoothlight.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric-api": "*",
+    "minecraft": "1.16.5"
+  }
+}

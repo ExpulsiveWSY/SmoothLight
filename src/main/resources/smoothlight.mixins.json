@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.smoothlight.client.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "smoothlight-refmap.json",
+  "client": [
+    "ClientPlayerEntityMixin",
+    "MinecraftClientMixin",
+    "LoginQueryResponseC2SPacketMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
