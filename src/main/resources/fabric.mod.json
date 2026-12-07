@@ -14,7 +14,7 @@
   "mixins": ["smoothlight.mixins.json"],
   "depends": {
     "fabricloader": ">=0.14.0",
-    "fabric-api": "*",
+    "fabric": "*",
     "minecraft": "1.16.5"
   }
 }
